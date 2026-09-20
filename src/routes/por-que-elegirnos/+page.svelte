@@ -63,7 +63,7 @@
 		property="og:description"
 		content="Atención personalizada, fabricación artesanal, personalización total y garantía: así trabaja Timbres y Sellos Saldias en Villa Alemana."
 	/>
-	<meta property="og:url" content="https://timbres-y-sellos-saldias.netlify.app/por-que-elegirnos" />
+	<meta property="og:url" content="https://timbresysellossaldias.cl/por-que-elegirnos" />
 </svelte:head>
 
 <!-- Hero -->

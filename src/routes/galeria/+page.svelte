@@ -60,7 +60,7 @@
 	<meta name="description" content="Galería de productos de Timbres y Sellos Saldias: timbres automáticos, manuales, fechadores, tampones y tinta. Mira la calidad artesanal de nuestros timbres personalizados." />
 	<meta property="og:title" content="Galería | Timbres y Sellos Saldias" />
 	<meta property="og:description" content="Galería de productos: timbres personalizados, fechadores, tampones y más." />
-	<meta property="og:url" content="https://timbres-y-sellos-saldias.netlify.app/galeria" />
+	<meta property="og:url" content="https://timbresysellossaldias.cl/galeria" />
 </svelte:head>
 
 <section class="mx-auto max-w-7xl px-4 py-12 sm:px-6">

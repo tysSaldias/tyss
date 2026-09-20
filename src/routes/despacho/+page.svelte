@@ -45,7 +45,7 @@
 	/>
 	<meta property="og:title" content="Despacho y Envíos | Timbres y Sellos Saldias" />
 	<meta property="og:description" content="Despacho gratis en Quilpué, Villa Alemana, Belloto y Peña Blanca. Envíos por pagar en Viña del Mar, Valparaíso, Limache, Concón y todo Chile. Envío gratis sobre $150.000 + IVA." />
-	<meta property="og:url" content="https://timbres-y-sellos-saldias.netlify.app/despacho" />
+	<meta property="og:url" content="https://timbresysellossaldias.cl/despacho" />
 </svelte:head>
 
 <!-- Hero -->
