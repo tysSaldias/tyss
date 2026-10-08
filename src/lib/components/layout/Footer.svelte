@@ -94,6 +94,22 @@
 			<p class="text-xs text-gray-500">
 				&copy; 2024 Timbres y Sellos Saldias. Todos los derechos reservados.
 			</p>
+
+			<!-- Built with Gentle-AI -->
+			<div class="mt-6 flex justify-center">
+				<a
+					href="https://github.com/Gentleman-Programming/gentle-ai"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					<img
+						width="220"
+						src="https://raw.githubusercontent.com/Gentleman-Programming/gentle-ai/main/docs/assets/brand/built-with-gentle-ai.png"
+						alt="Built with Gentle-AI"
+						loading="lazy"
+					/>
+				</a>
+			</div>
 		</div>
 	</div>
 </footer>
