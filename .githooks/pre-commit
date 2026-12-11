@@ -1,0 +1,48 @@
+#!/bin/sh
+# Escaneo de secretos antes de commitear — mismo criterio que RooterValis.
+#
+# Activación, una vez por clon:
+#   git config core.hooksPath .githooks
+#
+# Bypass consciente: SECRET_SCAN_SKIP=1 git commit ...
+# Si el bypass se usa, se anota en el mensaje del commit por qué.
+
+set -eu
+
+if [ "${SECRET_SCAN_SKIP:-0}" = "1" ]; then
+	echo "pre-commit: escaneo de secretos omitido (SECRET_SCAN_SKIP=1)" >&2
+	exit 0
+fi
+
+# 1) Archivos que no deberían estar en el índice nunca.
+#    .env.example sí: es la plantilla de nombres.
+archivos=$(git diff --cached --name-only --diff-filter=ACMR)
+prohibidos=$(printf '%s\n' "$archivos" \
+	| grep -E '(^|/)\.env($|\.)' \
+	| grep -vE '(^|/)\.env\.(example|sample|template)$' || true)
+if [ -n "$prohibidos" ]; then
+	echo "pre-commit: no se commitea un archivo de entorno:" >&2
+	printf '  %s\n' $prohibidos >&2
+	echo "pre-commit: usa .env.example para documentar los nombres." >&2
+	exit 1
+fi
+
+# 2) Credenciales en las líneas agregadas.
+#    Se excluye este mismo hook (contiene los patrones) y docs/.
+diff=$(git diff --cached -U0 -- . ':(exclude).githooks/*' ':(exclude)docs/*' 2>/dev/null || true)
+[ -n "$diff" ] || exit 0
+
+hallazgos=$(printf '%s\n' "$diff" \
+	| grep -E '^\+' \
+	| grep -nE -- '-----BEGIN [A-Z ]*PRIVATE KEY-----|ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|xox[baprs]-[A-Za-z0-9-]{10,}' || true)
+
+if [ -n "$hallazgos" ]; then
+	echo "pre-commit: posible credencial en el commit:" >&2
+	printf '%s\n' "$hallazgos" >&2
+	echo "" >&2
+	echo "pre-commit: sacala del código y usá una variable de entorno." >&2
+	echo "pre-commit: si es un falso positivo, SECRET_SCAN_SKIP=1 git commit ..." >&2
+	exit 1
+fi
+
+exit 0
