@@ -32,11 +32,6 @@ jobs:
       - name: Instalar dependencias
         run: npm ci
 
-      # Los tipos bloquean el merge. En local `npm run check` puede quejarse de las
-      # variables PUBLIC_*/service-role ausentes; en CI vienen con relleno en el
-      # bloque `env` de arriba, así que un run rojo acá es un error real de tipos.
-      # W4 quedó cerrada declarando `locals.supabase` como `SupabaseClient | null`
-      # en src/app.d.ts, con guards en sus consumidores.
       - name: Chequeo de tipos
         run: npm run check
 

@@ -27,15 +27,9 @@ rama corta  →  commit  →  push a tu rama  →  PR  →  CI verde  →  Tyto 
 | tipos | `npm run check` | bloqueante |
 | build | `npm run build` | bloqueante |
 
-**W4 — cerrada**: `src/app.d.ts` declara `locals.supabase` como
-`SupabaseClient | null`, que es lo que `src/hooks.server.ts` ya hacía cuando faltan
-las variables de entorno, y los consumidores (`src/routes/api/reviews/[productId]/`
-y `src/routes/producto/[slug]/`) tienen sus guards. El paso de tipos ya no lleva
-`continue-on-error`: frena el merge si aparece un error.
-
-En local, `npm run check` todavía puede reportar errores por las variables
-`PUBLIC_*` y la de service role ausentes. En CI no aparecen: el workflow las define
-como relleno en su bloque `env`.
+**W4 — cerrada**: la deuda de tipos (`locals.supabase` nulo frente a un tipo no
+nulo) se corrigió en esta misma rama, así que el paso de tipos del CI ya es
+bloqueante. El número de la deuda lo asigna la cola de trabajo.
 
 El número de la deuda lo asigna la **cola de trabajo** de Gandalf
 (`~/agentes/gandalf/Tyss/cola.md`), no quien la descubre: es la fuente única de ids.
