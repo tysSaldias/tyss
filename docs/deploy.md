@@ -47,14 +47,19 @@ de Node y el redirect SSR a `/.netlify/functions/sveltekit-render`.
 
 `.githooks/pre-commit` frena dos cosas: archivos de entorno mal nombrados en el
 índice (`.env.example` sí está permitido) y credenciales en las líneas agregadas.
-Se activa una vez por clon:
+**No hay que activarlo, y hay una razón concreta: no corras `git config core.hooksPath .githooks`.**
+Este clon tiene `core.hooksPath` apuntando a `~/harness/hooks`, que trae los hooks del home
+(`commit-msg`, `pre-commit`, `pre-push`). Git admite **un solo** `hooksPath`, así que activar
+el del repo apaga los tres del harness en el acto — y como `.githooks/` no existe en todas
+las ramas, un clon puede quedar con **cero** hooks sin que nadie lo note.
 
-```sh
-git config core.hooksPath .githooks
-```
+En su lugar, el `pre-commit` del harness **encadena**: hace su control y después ejecuta
+`.githooks/pre-commit` del repo, si existe y es ejecutable. Los dos esquemas conviven y no
+hay que elegir. (Medido por Gandalf el 2026-12-06: intentar activarlo a mano dejó el clon sin
+ningún hook; revertido.)
 
-Si un falso positivo te traba: `SECRET_SCAN_SKIP=1 git commit ...`, y se anota en
-el mensaje por qué.
+Si un falso positivo te traba: `SECRET_SCAN_SKIP=1 git commit ...`, y se anota en el mensaje
+por qué.
 
 ## Migraciones de base
 
