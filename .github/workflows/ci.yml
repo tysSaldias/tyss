@@ -32,14 +32,12 @@ jobs:
       - name: Instalar dependencias
         run: npm ci
 
-      # TODO(W4): hoy hay UN error de tipos real y preexistente
-      # (src/hooks.server.ts:12 asigna null a locals.supabase, que src/app.d.ts
-      # declara no nulo). Mientras no esté arreglado, este paso reporta pero no
-      # bloquea: el resto del chequeo ya es útil. Cuando W4 cierre, borrar
-      # `continue-on-error` y el paso pasa a ser obligatorio.
-      # El id W4 lo asigna la cola de Gandalf (~/agentes/gandalf/Tyss/cola.md).
+      # Los tipos bloquean el merge. En local `npm run check` puede quejarse de las
+      # variables PUBLIC_*/service-role ausentes; en CI vienen con relleno en el
+      # bloque `env` de arriba, así que un run rojo acá es un error real de tipos.
+      # W4 quedó cerrada declarando `locals.supabase` como `SupabaseClient | null`
+      # en src/app.d.ts, con guards en sus consumidores.
       - name: Chequeo de tipos
-        continue-on-error: true
         run: npm run check
 
       - name: Build
