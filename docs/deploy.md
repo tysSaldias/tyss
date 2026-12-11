@@ -24,13 +24,16 @@ rama corta  →  commit  →  push a tu rama  →  PR  →  CI verde  →  Tyto 
 | paso | comando | estado |
 |---|---|---|
 | dependencias | `npm ci` | bloqueante |
-| tipos | `npm run check` | **reporta, no bloquea** (ver W1) |
+| tipos | `npm run check` | **reporta, no bloquea** (ver W4) |
 | build | `npm run build` | bloqueante |
 
-**W1 — deuda conocida**: `src/hooks.server.ts:12` asigna `null` a `locals.supabase`
+**W4 — deuda conocida**: `src/hooks.server.ts:12` asigna `null` a `locals.supabase`
 mientras `src/app.d.ts` lo declara no nulo. Mientras eso no se arregle, el paso de
 tipos corre con `continue-on-error` y no frena el merge. Cuando se arregle, se
 borra esa línea y pasa a ser obligatorio.
+
+El número de la deuda lo asigna la **cola de trabajo** de Gandalf
+(`~/agentes/gandalf/Tyss/cola.md`), no quien la descubre: es la fuente única de ids.
 
 ## El disparador del deploy
 
