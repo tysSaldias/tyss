@@ -29,7 +29,11 @@ rama corta  →  commit  →  push a tu rama  →  PR  →  CI verde  →  Tyto 
 
 **W4 — cerrada**: la deuda de tipos (`locals.supabase` nulo frente a un tipo no
 nulo) se corrigió en esta misma rama, así que el paso de tipos del CI ya es
-bloqueante. El número de la deuda lo asigna la cola de trabajo.
+bloqueante.
+
+En local, `npm run check` todavía puede reportar errores por las variables
+`PUBLIC_*` y la de service role ausentes. En CI no aparecen: el workflow las define
+como relleno en su bloque `env`.
 
 El número de la deuda lo asigna la **cola de trabajo** de Gandalf
 (`~/agentes/gandalf/Tyss/cola.md`), no quien la descubre: es la fuente única de ids.
