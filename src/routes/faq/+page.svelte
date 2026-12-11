@@ -39,7 +39,7 @@
 				},
 				{
 					q: '¿Dónde están ubicados?',
-					a: 'Nuestra tienda principal está en Av. Valparaíso 1311, Villa Alemana, Región de Valparaíso, y contamos con una sucursal en Estilomania — Uniformes Corporativos, en Calle Santiago 851, local 4, Villa Alemana.'
+					a: 'Nuestra tienda está en Calle Santiago 851, local 4, Villa Alemana, Región de Valparaíso, dentro de Estilomania — Uniformes Corporativos.'
 				},
 				{
 					q: '¿Atienden en todo Chile?',
@@ -47,7 +47,7 @@
 				},
 				{
 					q: '¿Cómo puedo contactarlos?',
-					a: `Puedes escribirnos por ${whatsappAnchor()} al ${PHONE_DISPLAY}, enviarnos un correo a timbresysellossaldias@gmail.com o visitarnos en nuestras sucursales de Villa Alemana. También puedes usar el formulario de nuestra página de ${internalLink('/contacto', 'contacto')}.`
+					a: `Puedes escribirnos por ${whatsappAnchor()} al ${PHONE_DISPLAY}, enviarnos un correo a timbresysellossaldias@gmail.com o visitarnos en nuestra sucursal de Villa Alemana. También puedes usar el formulario de nuestra página de ${internalLink('/contacto', 'contacto')}.`
 				},
 				{
 					q: '¿Cuál es el horario de atención?',
@@ -73,17 +73,17 @@
 		},
 		{
 			id: 'ubicacion',
-			title: 'Ubicación y Sucursales',
+			title: 'Ubicación',
 			description: 'Dónde encontrarnos en Villa Alemana.',
 			icon: '📍',
 			items: [
 				{
-					q: '¿Dónde está la tienda principal de Timbres y Sellos Saldias?',
-					a: 'La tienda principal está en Av. Valparaíso 1311, Villa Alemana, Región de Valparaíso. Ahí fabricamos y entregamos timbres y sellos personalizados, con atención de lunes a viernes de 10:00 a 18:00 hrs.'
+					q: '¿Dónde está la tienda de Timbres y Sellos Saldias?',
+					a: 'Está en Calle Santiago 851, local 4, Villa Alemana, Región de Valparaíso, dentro de Estilomania — Uniformes Corporativos. Ahí entregamos timbres y sellos personalizados, con atención de lunes a viernes de 10:00 a 18:00 hrs.'
 				},
 				{
-					q: '¿Dónde queda la sucursal Estilomania?',
-					a: 'La sucursal Estilomania — Uniformes Corporativos queda en Calle Santiago 851, local 4, Villa Alemana. Es uno de nuestros puntos de venta oficiales, junto a la tienda principal de Av. Valparaíso 1311.'
+					q: '¿Qué es Estilomania?',
+					a: 'Es nuestro punto de venta oficial: Estilomania — Uniformes Corporativos, en Calle Santiago 851, local 4, Villa Alemana. Ahí retiras tus pedidos y encuentras además uniformes corporativos.'
 				},
 				{
 					q: '¿Atienden en Viña del Mar, Valparaíso o Quilpué?',
@@ -91,11 +91,11 @@
 				},
 				{
 					q: '¿Necesito pedir hora para visitar la tienda?',
-					a: 'No, no necesitas hora. La atención presencial es por orden de llegada, de lunes a viernes entre 10:00 y 18:00 hrs. Puedes llegar directamente a Av. Valparaíso 1311, Villa Alemana.'
+					a: 'No, no necesitas hora. La atención presencial es por orden de llegada, de lunes a viernes entre 10:00 y 18:00 hrs. Puedes llegar directamente a Calle Santiago 851, local 4, Villa Alemana.'
 				},
 				{
-					q: '¿Qué productos encuentro en la sucursal Estilomania?',
-					a: `Estilomania es una de nuestras sucursales oficiales y se especializa en uniformes corporativos. Para saber qué productos y entregas se coordinan desde esa sucursal, escríbenos por ${whatsappAnchor()} al ${PHONE_DISPLAY} y te confirmamos.`
+					q: '¿Qué productos encuentro en Estilomania?',
+					a: `Estilomania es nuestro punto de venta oficial y se especializa en uniformes corporativos. Para saber qué productos y entregas se coordinan desde ahí, escríbenos por ${whatsappAnchor()} al ${PHONE_DISPLAY} y te confirmamos.`
 				}
 			]
 		},
@@ -123,7 +123,7 @@
 				},
 				{
 					q: '¿Puedo retirar mi pedido personalmente?',
-					a: `Sí, puedes retirar tu pedido directamente en nuestros puntos de venta oficiales: Av. Valparaíso 1311, Villa Alemana, o la sucursal Estilomania en Calle Santiago 851, local 4. Coordina el retiro por WhatsApp y te lo dejamos listo. En nuestra página de ${internalLink('/despacho', 'despacho y envíos')} encuentras las direcciones, los horarios y las condiciones de retiro.`
+					a: `Sí, puedes retirar tu pedido en Estilomania — Uniformes Corporativos, Calle Santiago 851, local 4, Villa Alemana. Coordina el retiro por WhatsApp y te lo dejamos listo. En nuestra página de ${internalLink('/despacho', 'despacho y envíos')} encuentras las direcciones, los horarios y las condiciones de retiro.`
 				},
 				{
 					q: '¿Tienen despacho gratis?',

@@ -45,9 +45,9 @@
 		},
 		{
 			icon: '📍',
-			title: 'Dos sucursales en Villa Alemana',
+			title: 'Nuestra tienda en Villa Alemana',
 			description:
-				'Encuéntranos en Av. Valparaíso 1311, Villa Alemana, y en Estilomania — Uniformes Corporativos, Calle Santiago 851, local 4. Atención presencial sin necesidad de pedir hora.'
+				'Encuéntranos en Estilomania — Uniformes Corporativos, Calle Santiago 851, local 4, Villa Alemana. Atención presencial sin necesidad de pedir hora.'
 		}
 	];
 </script>

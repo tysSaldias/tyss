@@ -20,7 +20,7 @@
 
 	const canonicalUrl = $derived(`${SITE_URL}${page.url.pathname === '/' ? '' : page.url.pathname}`);
 
-	// LocalBusiness structured data (Store) — main branch, Av. Valparaíso 1311.
+	// LocalBusiness structured data (Store) — Calle Santiago 851, local 4.
 	const localBusinessSchema = {
 		'@context': 'https://schema.org',
 		'@type': 'Store',
@@ -41,15 +41,10 @@
 		sameAs: [INSTAGRAM_URL],
 		address: {
 			'@type': 'PostalAddress',
-			streetAddress: 'Av. Valparaíso 1311',
+			streetAddress: 'Calle Santiago 851, local 4',
 			addressLocality: 'Villa Alemana',
 			addressRegion: 'Valparaíso',
 			addressCountry: 'CL'
-		},
-		geo: {
-			'@type': 'GeoCoordinates',
-			latitude: -33.0457774,
-			longitude: -71.3937538
 		}
 	};
 </script>
