@@ -6,7 +6,8 @@ declare global {
 	namespace App {
 		// interface Error {}
 		interface Locals {
-			supabase: SupabaseClient;
+			// null during prerender/build, where the Supabase env vars may be absent
+			supabase: SupabaseClient | null;
 			session: Session | null;
 		}
 		// interface PageData {}
