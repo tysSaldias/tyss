@@ -1,0 +1,14 @@
+# Code owners — quién revisa cada parte antes de mergear.
+#
+# Igual que en RooterValis: todo PR necesita al menos una revisión de un code
+# owner antes de mergear. Si GitHub no la exige todavía, es un ajuste de
+# repositorio (Settings → Branches → Protect master → Require review from Code
+# Owners), no algo que este archivo pueda imponer solo.
+
+* @tysSaldias
+
+# Piezas que tocan el dinero o los datos de clientes: revisión obligatoria.
+/supabase/migrations/ @tysSaldias
+/src/routes/api/ @tysSaldias
+/netlify.toml @tysSaldias
+/.github/ @tysSaldias

@@ -2,6 +2,11 @@
   command = "npm run build"
   publish = "build"
 
+# Misma versión de Node que usa el CI (.github/workflows/ci.yml) y que verifica
+# package-lock: si cambian, cambian juntas.
+[build.environment]
+  NODE_VERSION = "22"
+
 # All other routes go to SvelteKit server function (SSR)
 [[redirects]]
   from = "/*"
