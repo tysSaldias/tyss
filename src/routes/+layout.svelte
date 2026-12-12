@@ -34,9 +34,9 @@
 		paymentAccepted: 'Efectivo, Transferencia, Tarjeta, Contra entrega',
 		openingHoursSpecification: {
 			'@type': 'OpeningHoursSpecification',
-			dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-			opens: '10:00',
-			closes: '18:00'
+			dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+			opens: '09:00',
+			closes: '22:00'
 		},
 		sameAs: [INSTAGRAM_URL],
 		address: {

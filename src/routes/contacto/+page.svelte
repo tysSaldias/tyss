@@ -173,7 +173,7 @@
 						</li>
 						<li class="flex items-start gap-2">
 							<span class="mt-0.5">⏰</span>
-							<span><strong class="text-gray-200">Horarios:</strong> Lun–Vie, 10:00–18:00 hrs</span>
+							<span><strong class="text-gray-200">Atención online:</strong> Lun–Dom, 09:00–22:00 hrs</span>
 						</li>
 						<li class="flex items-start gap-2">
 							<span class="mt-0.5">📍</span>
