@@ -48,6 +48,9 @@ export const GET: RequestHandler = async ({ params, locals }) => {
 	}
 
 	const supabase = locals.supabase;
+	if (!supabase) {
+		throw error(500, 'Supabase is not configured');
+	}
 
 	// Fetch reviews for the product
 	const { data: reviews, error: fetchError } = await supabase
@@ -123,6 +126,9 @@ export const POST: RequestHandler = async ({ params, request, locals }) => {
 	}
 
 	const supabase = locals.supabase;
+	if (!supabase) {
+		throw error(500, 'Supabase is not configured');
+	}
 	const user_id = session.user.id;
 
 	// Check if user already has a review for this product
@@ -198,6 +204,9 @@ export const DELETE: RequestHandler = async ({ params, locals }) => {
 	}
 
 	const supabase = locals.supabase;
+	if (!supabase) {
+		throw error(500, 'Supabase is not configured');
+	}
 	const user_id = session.user.id;
 
 	// Delete review (RLS ensures user can only delete their own)

@@ -134,7 +134,7 @@
 			<ul class="list-disc pl-6 space-y-2">
 				<li><strong class="text-white">Email:</strong> <a href="mailto:timbresysellossaldias@gmail.com" class="text-green-500 hover:text-green-400 underline">timbresysellossaldias@gmail.com</a></li>
 				<li><strong class="text-white">WhatsApp:</strong> <a href="https://wa.me/{WHATSAPP_NUMBER}" target="_blank" rel="noopener noreferrer" class="text-green-500 hover:text-green-400 underline">{PHONE_DISPLAY}</a></li>
-				<li><strong class="text-white">Dirección:</strong> Av. Valparaíso 1311, Villa Alemana, Valparaíso</li>
+				<li><strong class="text-white">Dirección:</strong> Calle Santiago 851, local 4, Villa Alemana, Valparaíso</li>
 			</ul>
 		</div>
 

@@ -32,6 +32,10 @@
 				Atendemos todo Quilpué, Villa Alemana, Belloto y Peña Blanca con despacho gratis, y
 				realizamos envíos a toda Chile por transferencia o factura.
 			</p>
+			<p>
+				Somos un taller cerrado, sin atención directa al público. Trabajamos solo vía online,
+				pero contamos con puntos de retiro previo acuerdo con el cliente.
+			</p>
 		</div>
 	</div>
 </section>

@@ -39,7 +39,7 @@
 				},
 				{
 					q: '¿Dónde están ubicados?',
-					a: 'Nuestra tienda principal está en Av. Valparaíso 1311, Villa Alemana, Región de Valparaíso, y contamos con una sucursal en Estilomania — Uniformes Corporativos, en Calle Santiago 851, local 4, Villa Alemana.'
+					a: 'Nuestra tienda está en Calle Santiago 851, local 4, Villa Alemana, Región de Valparaíso, dentro de Estilomania — Uniformes Corporativos.'
 				},
 				{
 					q: '¿Atienden en todo Chile?',
@@ -47,11 +47,11 @@
 				},
 				{
 					q: '¿Cómo puedo contactarlos?',
-					a: `Puedes escribirnos por ${whatsappAnchor()} al ${PHONE_DISPLAY}, enviarnos un correo a timbresysellossaldias@gmail.com o visitarnos en nuestras sucursales de Villa Alemana. También puedes usar el formulario de nuestra página de ${internalLink('/contacto', 'contacto')}.`
+					a: `Puedes escribirnos por ${whatsappAnchor()} al ${PHONE_DISPLAY}, enviarnos un correo a timbresysellossaldias@gmail.com o coordinar el retiro en Estilomania, Villa Alemana. También puedes usar el formulario de nuestra página de ${internalLink('/contacto', 'contacto')}.`
 				},
 				{
 					q: '¿Cuál es el horario de atención?',
-					a: 'Atendemos de lunes a viernes de 10:00 a 18:00 hrs. La atención presencial es por orden de llegada, sin necesidad de pedir hora. Por WhatsApp respondemos durante el mismo horario.'
+					a: 'Atendemos solo online, de lunes a domingo de 09:00 a 22:00 hrs, por WhatsApp o correo. No recibimos público: el taller está en Quilpué y es cerrado al público.'
 				},
 				{
 					q: '¿Cómo hago un pedido?',
@@ -73,29 +73,29 @@
 		},
 		{
 			id: 'ubicacion',
-			title: 'Ubicación y Sucursales',
+			title: 'Ubicación',
 			description: 'Dónde encontrarnos en Villa Alemana.',
 			icon: '📍',
 			items: [
 				{
-					q: '¿Dónde está la tienda principal de Timbres y Sellos Saldias?',
-					a: 'La tienda principal está en Av. Valparaíso 1311, Villa Alemana, Región de Valparaíso. Ahí fabricamos y entregamos timbres y sellos personalizados, con atención de lunes a viernes de 10:00 a 18:00 hrs.'
+					q: '¿Dónde está la tienda de Timbres y Sellos Saldias?',
+					a: 'Está en Calle Santiago 851, local 4, Villa Alemana, Región de Valparaíso, dentro de Estilomania — Uniformes Corporativos. Ahí entregamos los timbres y sellos personalizados que coordinas online, siempre con retiro previo acuerdo.'
 				},
 				{
-					q: '¿Dónde queda la sucursal Estilomania?',
-					a: 'La sucursal Estilomania — Uniformes Corporativos queda en Calle Santiago 851, local 4, Villa Alemana. Es uno de nuestros puntos de venta oficiales, junto a la tienda principal de Av. Valparaíso 1311.'
+					q: '¿Qué es Estilomania?',
+					a: 'Es nuestro punto de venta oficial: Estilomania — Uniformes Corporativos, en Calle Santiago 851, local 4, Villa Alemana. Ahí retiras tus pedidos y encuentras además uniformes corporativos.'
 				},
 				{
 					q: '¿Atienden en Viña del Mar, Valparaíso o Quilpué?',
 					a: 'Sí, atendemos a clientes de toda la Región de Valparaíso. Ofrecemos despacho gratis en Quilpué, Villa Alemana, Belloto y Peña Blanca. Para Viña del Mar, Valparaíso, Limache, Concón, Curauma y alrededores, el envío es por pagar. Enviamos a todo Chile por Starken o Bluexpress.'
 				},
 				{
-					q: '¿Necesito pedir hora para visitar la tienda?',
-					a: 'No, no necesitas hora. La atención presencial es por orden de llegada, de lunes a viernes entre 10:00 y 18:00 hrs. Puedes llegar directamente a Av. Valparaíso 1311, Villa Alemana.'
+					q: '¿Puedo ir al taller o a la tienda a comprar?',
+					a: 'No. El taller está en Quilpué y es cerrado al público: no recibimos visitas. Trabajamos solo vía online y, si eliges retiro, se coordina previamente por WhatsApp en nuestro único punto de retiro, Estilomania — Uniformes Corporativos, en Calle Santiago 851, local 4, Villa Alemana.'
 				},
 				{
-					q: '¿Qué productos encuentro en la sucursal Estilomania?',
-					a: `Estilomania es una de nuestras sucursales oficiales y se especializa en uniformes corporativos. Para saber qué productos y entregas se coordinan desde esa sucursal, escríbenos por ${whatsappAnchor()} al ${PHONE_DISPLAY} y te confirmamos.`
+					q: '¿Qué productos encuentro en Estilomania?',
+					a: `Estilomania es nuestro punto de venta oficial y se especializa en uniformes corporativos. Para saber qué productos y entregas se coordinan desde ahí, escríbenos por ${whatsappAnchor()} al ${PHONE_DISPLAY} y te confirmamos.`
 				}
 			]
 		},
@@ -123,7 +123,7 @@
 				},
 				{
 					q: '¿Puedo retirar mi pedido personalmente?',
-					a: `Sí, puedes retirar tu pedido directamente en nuestros puntos de venta oficiales: Av. Valparaíso 1311, Villa Alemana, o la sucursal Estilomania en Calle Santiago 851, local 4. Coordina el retiro por WhatsApp y te lo dejamos listo. En nuestra página de ${internalLink('/despacho', 'despacho y envíos')} encuentras las direcciones, los horarios y las condiciones de retiro.`
+					a: `Sí. El retiro es en nuestro único punto de retiro, Estilomania — Uniformes Corporativos, Calle Santiago 851, local 4, Villa Alemana, y siempre se coordina previamente por WhatsApp: escríbenos y te lo dejamos listo. En nuestra página de ${internalLink('/despacho', 'despacho y envíos')} encuentras la dirección, los horarios de atención online y las condiciones de retiro.`
 				},
 				{
 					q: '¿Tienen despacho gratis?',
@@ -147,7 +147,7 @@
 				},
 				{
 					q: '¿Aceptan tarjetas?',
-					a: 'Sí, aceptamos tarjeta de crédito y débito. Puedes pagar con tarjeta tanto en tienda como al coordinar tu pedido por WhatsApp.'
+					a: 'Sí, aceptamos tarjeta de crédito y débito. Puedes pagar con tarjeta al coordinar tu pedido por WhatsApp o al momento del retiro.'
 				},
 				{
 					q: '¿Puedo pagar en efectivo?',

@@ -20,7 +20,7 @@
 
 	const canonicalUrl = $derived(`${SITE_URL}${page.url.pathname === '/' ? '' : page.url.pathname}`);
 
-	// LocalBusiness structured data (Store) — main branch, Av. Valparaíso 1311.
+	// LocalBusiness structured data (Store) — Calle Santiago 851, local 4.
 	const localBusinessSchema = {
 		'@context': 'https://schema.org',
 		'@type': 'Store',
@@ -34,22 +34,17 @@
 		paymentAccepted: 'Efectivo, Transferencia, Tarjeta, Contra entrega',
 		openingHoursSpecification: {
 			'@type': 'OpeningHoursSpecification',
-			dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-			opens: '10:00',
-			closes: '18:00'
+			dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+			opens: '09:00',
+			closes: '22:00'
 		},
 		sameAs: [INSTAGRAM_URL],
 		address: {
 			'@type': 'PostalAddress',
-			streetAddress: 'Av. Valparaíso 1311',
+			streetAddress: 'Calle Santiago 851, local 4',
 			addressLocality: 'Villa Alemana',
 			addressRegion: 'Valparaíso',
 			addressCountry: 'CL'
-		},
-		geo: {
-			'@type': 'GeoCoordinates',
-			latitude: -33.0457774,
-			longitude: -71.3937538
 		}
 	};
 </script>

@@ -103,7 +103,7 @@
 			<p class="leading-relaxed text-gray-400">
 				Esta política sigue lo establecido en la Ley N° 19.496 sobre Protección de los
 				Derechos de los Consumidores y aplica a las compras realizadas a través de nuestros
-				canales: presencial, WhatsApp y en línea. Te la explicamos en palabras simples, para
+				canales online: WhatsApp, correo y en línea, más el retiro previo acuerdo en nuestro punto de retiro. Te la explicamos en palabras simples, para
 				que sepas qué esperar de tus compras con nosotros.
 			</p>
 		</div>

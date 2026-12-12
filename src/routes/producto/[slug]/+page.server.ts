@@ -52,8 +52,8 @@ export const load: PageServerLoad = async ({ params, locals }) => {
 		}
 	}
 
-	// Feature flag check
-	if (PUBLIC_REVIEWS_ENABLED !== 'true') {
+	// Feature flag check (also covers a Supabase client unavailable at prerender time)
+	if (PUBLIC_REVIEWS_ENABLED !== 'true' || !locals.supabase) {
 		return {
 			product,
 			reviews: [],

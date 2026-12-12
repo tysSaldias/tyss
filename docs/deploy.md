@@ -24,13 +24,16 @@ rama corta  →  commit  →  push a tu rama  →  PR  →  CI verde  →  Tyto 
 | paso | comando | estado |
 |---|---|---|
 | dependencias | `npm ci` | bloqueante |
-| tipos | `npm run check` | **reporta, no bloquea** (ver W4) |
+| tipos | `npm run check` | bloqueante |
 | build | `npm run build` | bloqueante |
 
-**W4 — deuda conocida**: `src/hooks.server.ts:12` asigna `null` a `locals.supabase`
-mientras `src/app.d.ts` lo declara no nulo. Mientras eso no se arregle, el paso de
-tipos corre con `continue-on-error` y no frena el merge. Cuando se arregle, se
-borra esa línea y pasa a ser obligatorio.
+**W4 — cerrada**: la deuda de tipos (`locals.supabase` nulo frente a un tipo no
+nulo) se corrigió en esta misma rama, así que el paso de tipos del CI ya es
+bloqueante.
+
+En local, `npm run check` todavía puede reportar errores por las variables
+`PUBLIC_*` y la de service role ausentes. En CI no aparecen: el workflow las define
+como relleno en su bloque `env`.
 
 El número de la deuda lo asigna la **cola de trabajo** de Gandalf
 (`~/agentes/gandalf/Tyss/cola.md`), no quien la descubre: es la fuente única de ids.
