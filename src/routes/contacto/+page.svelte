@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { generateSimpleWhatsAppLink } from '$lib/utils/wsp';
+	import SucursalAliada from '$lib/components/home/SucursalAliada.svelte';
 
 	let submitted = $state(false);
 	let error = $state('');
@@ -188,6 +189,11 @@
 					</ul>
 				</div>
 			</div>
+		</div>
+
+		<!-- Punto de venta aliado -->
+		<div class="mt-10">
+			<SucursalAliada />
 		</div>
 
 		<!-- Mapa -->
