@@ -4,7 +4,7 @@
 
 	const WHATSAPP_LINK = generateSimpleWhatsAppLink();
 	const INSTAGRAM_LINK = INSTAGRAM_URL;
-	const HORARIO = 'Lun–Vie, 10:00–18:00 hrs';
+	const HORARIO = 'Lun–Dom, 09:00–22:00 hrs';
 
 	const razones = [
 		{
@@ -45,9 +45,9 @@
 		},
 		{
 			icon: '📍',
-			title: 'Nuestra tienda en Villa Alemana',
+			title: 'Punto de retiro en Villa Alemana',
 			description:
-				'Encuéntranos en Estilomania — Uniformes Corporativos, Calle Santiago 851, local 4, Villa Alemana. Atención presencial sin necesidad de pedir hora.'
+				'Retira tu pedido en Estilomania — Uniformes Corporativos, Calle Santiago 851, local 4, Villa Alemana. El retiro se coordina previamente y la atención es solo online.'
 		}
 	];
 </script>

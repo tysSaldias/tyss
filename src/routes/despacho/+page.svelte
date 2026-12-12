@@ -2,13 +2,13 @@
 	import { generateSimpleWhatsAppLink, PHONE_DISPLAY } from '$lib/utils/wsp';
 
 	const WHATSAPP_LINK = generateSimpleWhatsAppLink();
-	const HORARIO = 'Lun–Vie, 10:00–18:00 hrs';
+	const HORARIO = 'Lun–Dom, 09:00–22:00 hrs';
 
 	const quickNav = [
 		{ href: '#despacho-gratis', label: '🚚 Despacho gratis en la zona' },
 		{ href: '#envios-chile', label: '📦 Envíos a todo Chile' },
 		{ href: '#tiempos', label: '⏰ Tiempos de fabricación y envío' },
-		{ href: '#retiro', label: '📍 Retiro en tienda' },
+		{ href: '#retiro', label: '📍 Retiro previo acuerdo' },
 		{ href: '#seguimiento', label: '💬 Seguimiento de tu pedido' },
 		{ href: '#requisitos', label: '📋 Condiciones de entrega' }
 	];
@@ -16,7 +16,7 @@
 	const sucursales = [
 		{
 			name: 'Estilomania — Uniformes Corporativos',
-			detail: 'Punto de venta oficial',
+			detail: 'Punto de retiro (previo acuerdo)',
 			address: 'Calle Santiago 851, local 4, Villa Alemana',
 			icon: '🏢'
 		}
@@ -35,7 +35,7 @@
 	<title>Despacho y Envíos | Timbres y Sellos Saldias</title>
 	<meta
 		name="description"
-		content="Despacho gratis en Quilpué, Villa Alemana, Belloto y Peña Blanca. Envíos por pagar en Viña del Mar, Valparaíso, Limache, Concón y todo Chile. Envío gratis sobre $150.000 + IVA. Retiro en tienda."
+		content="Despacho gratis en Quilpué, Villa Alemana, Belloto y Peña Blanca. Envíos por pagar en Viña del Mar, Valparaíso, Limache, Concón y todo Chile. Envío gratis sobre $150.000 + IVA. Retiro previo acuerdo."
 	/>
 	<meta property="og:title" content="Despacho y Envíos | Timbres y Sellos Saldias" />
 	<meta property="og:description" content="Despacho gratis en Quilpué, Villa Alemana, Belloto y Peña Blanca. Envíos por pagar en Viña del Mar, Valparaíso, Limache, Concón y todo Chile. Envío gratis sobre $150.000 + IVA." />
@@ -49,7 +49,7 @@
 		<p class="mt-4 leading-relaxed text-gray-400">
 			Toda la información sobre cómo recibes tu pedido en un solo lugar: despacho gratis en
 			Quilpué, Villa Alemana, Belloto y Peña Blanca, envíos por pagar en Viña del Mar, Valparaíso, Limache, Concón, Curauma y alrededores, envío gratis a todo Chile sobre
-			$150.000 + IVA, y retiro presencial en nuestra sucursal de Villa Alemana.
+			$150.000 + IVA, y retiro en Estilomania, Villa Alemana, siempre coordinado previamente.
 		</p>
 	</div>
 
@@ -174,7 +174,7 @@
 		</div>
 	</section>
 
-	<!-- Retiro en tienda -->
+	<!-- Retiro previo acuerdo -->
 	<section id="retiro" class="mx-auto mt-14 max-w-4xl scroll-mt-24">
 		<div class="mb-6 flex items-center gap-3">
 			<span
@@ -184,16 +184,15 @@
 				📍
 			</span>
 			<div>
-				<h2 class="text-xl font-bold text-white sm:text-2xl">Retiro en tienda</h2>
-				<p class="text-sm text-gray-400">Retira tu pedido sin esperas en nuestra sucursal.</p>
+				<h2 class="text-xl font-bold text-white sm:text-2xl">Retiro previo acuerdo</h2>
+				<p class="text-sm text-gray-400">El retiro se coordina antes: no recibimos público en el local.</p>
 			</div>
 		</div>
 		<div class="rounded-xl bg-brand-card p-6">
 			<p class="leading-relaxed text-gray-400">
-				Puedes retirar tu pedido en nuestra sucursal de Villa Alemana, {HORARIO}.
-				La atención presencial es
-				<strong class="text-gray-200">por orden de llegada</strong>, sin necesidad de pedir hora.
-				Coordina el retiro por WhatsApp y te lo dejamos listo.
+				El retiro es <strong class="text-gray-200">siempre previo acuerdo</strong>: lo coordinamos contigo
+				por WhatsApp y te esperamos en nuestro único punto de retiro, Estilomania en Villa Alemana.
+				No se reciben visitas en el taller. La atención es solo online: {HORARIO}.
 			</p>
 			<div class="mt-5 grid gap-4">
 				{#each sucursales as sucursal}
@@ -207,7 +206,7 @@
 			</div>
 			<div class="mt-5 rounded-lg bg-brand-purple/10 p-4">
 				<p class="text-sm text-gray-300">
-					<strong class="text-white">Horario:</strong> {HORARIO}
+					<strong class="text-white">Horario de atención online:</strong> {HORARIO}
 				</p>
 			</div>
 		</div>
