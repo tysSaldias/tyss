@@ -177,12 +177,12 @@
 						</li>
 						<li class="flex items-start gap-2">
 							<span class="mt-0.5">📍</span>
-							<span><strong class="text-gray-200">Dirección:</strong> Av. Valparaíso 1311, Villa Alemana, Valparaíso</span>
+							<span><strong class="text-gray-200">Dirección:</strong> Calle Santiago 851, local 4, Villa Alemana, Valparaíso</span>
 						</li>
 						<li class="flex items-start gap-2">
 							<span class="mt-0.5">🏪</span>
 							<span
-								><strong class="text-gray-200">Sucursal Estilomania:</strong> Calle Santiago 851, local 4, Villa Alemana (uniformes corporativos)</span
+								><strong class="text-gray-200">Punto de venta:</strong> Estilomania — Uniformes Corporativos</span
 							>
 						</li>
 					</ul>
@@ -192,27 +192,8 @@
 
 		<!-- Mapa -->
 		<div class="mt-10 rounded-xl bg-brand-card p-6">
-			<h2 class="text-lg font-semibold text-white">Nuestras Sucursales</h2>
-			<div class="mt-4 grid gap-6 lg:grid-cols-2">
-				<div>
-					<p class="text-sm text-gray-300">
-						<strong class="text-white">IMPRENTA</strong>
-						<br />
-						Av. Valparaíso 1311, Villa Alemana
-					</p>
-					<div class="mt-3 overflow-hidden rounded-lg">
-						<iframe
-							src="https://maps.google.com/maps?q=Avenida+Valparaiso+1311,+Villa+Alemana,+Valparaiso&t=&z=17&ie=UTF8&iwloc=&output=embed"
-							width="100%"
-							height="300"
-							style="border:0;"
-							allowfullscreen
-							loading="lazy"
-							referrerpolicy="no-referrer-when-downgrade"
-							title="Mapa de ubicación - Av. Valparaíso 1311, Villa Alemana"
-						></iframe>
-					</div>
-				</div>
+			<h2 class="text-lg font-semibold text-white">Nuestra Ubicación</h2>
+			<div class="mt-4">
 				<div>
 					<p class="text-sm text-gray-300">
 						<strong class="text-white">Estilomania — Uniformes Corporativos</strong>

@@ -15,12 +15,6 @@
 
 	const sucursales = [
 		{
-			name: 'Timbres y Sellos Saldias',
-			detail: 'Sucursal principal',
-			address: 'Av. Valparaíso 1311, Villa Alemana, Valparaíso',
-			icon: '🏪'
-		},
-		{
 			name: 'Estilomania — Uniformes Corporativos',
 			detail: 'Punto de venta oficial',
 			address: 'Calle Santiago 851, local 4, Villa Alemana',
@@ -55,7 +49,7 @@
 		<p class="mt-4 leading-relaxed text-gray-400">
 			Toda la información sobre cómo recibes tu pedido en un solo lugar: despacho gratis en
 			Quilpué, Villa Alemana, Belloto y Peña Blanca, envíos por pagar en Viña del Mar, Valparaíso, Limache, Concón, Curauma y alrededores, envío gratis a todo Chile sobre
-			$150.000 + IVA, y retiro presencial en nuestras sucursales de Villa Alemana.
+			$150.000 + IVA, y retiro presencial en nuestra sucursal de Villa Alemana.
 		</p>
 	</div>
 
@@ -191,17 +185,17 @@
 			</span>
 			<div>
 				<h2 class="text-xl font-bold text-white sm:text-2xl">Retiro en tienda</h2>
-				<p class="text-sm text-gray-400">Retira tu pedido sin esperas en nuestras sucursales.</p>
+				<p class="text-sm text-gray-400">Retira tu pedido sin esperas en nuestra sucursal.</p>
 			</div>
 		</div>
 		<div class="rounded-xl bg-brand-card p-6">
 			<p class="leading-relaxed text-gray-400">
-				Puedes retirar tu pedido en cualquiera de nuestras sucursales de Villa Alemana, {HORARIO}.
+				Puedes retirar tu pedido en nuestra sucursal de Villa Alemana, {HORARIO}.
 				La atención presencial es
 				<strong class="text-gray-200">por orden de llegada</strong>, sin necesidad de pedir hora.
 				Coordina el retiro por WhatsApp y te lo dejamos listo.
 			</p>
-			<div class="mt-5 grid gap-4 sm:grid-cols-2">
+			<div class="mt-5 grid gap-4">
 				{#each sucursales as sucursal}
 					<div class="rounded-xl border border-brand-border bg-gray-900/50 p-5">
 						<span class="text-xl" aria-hidden="true">{sucursal.icon}</span>
